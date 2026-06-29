@@ -1,0 +1,57 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 环境变量与敏感文件
+.env
+.env.*
+*.local
+
+# 日志
+*.log
+
+# 操作系统
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 测试数据（包含样本密钥数据，不宜公开）
+tests/drone_*.txt
+tests/drone_samples.txt
+
+# 调试/集成测试脚本（包含真实服务器IP和凭证，不宜公开）
+tests/get_token.py
+tests/debug_demask.py
+tests/droneIDTest.py
+tests/extract_20_drone_keys.py
+tests/extract_drone_samples.py
+tests/extract_one_drone_100data.py
+tests/hex_formatter.py
+tests/check_packet_type.py
+tests/test_request.py
+tests/test_priority.py
+tests/test_priority_reverse.py
+tests/test_packet_custom.py
+tests/test_key_dedup.py
+
+# 其他
+0.109.0
+Command-line.txt

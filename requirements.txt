@@ -1,0 +1,31 @@
+# Web Framework
+fastapi==0.103.2
+uvicorn==0.32.0
+starlette==0.27.0
+pydantic==1.10.13
+
+# Async HTTP Client
+httpx[http2]==0.27.2
+
+# Database
+sqlalchemy==2.0.34
+aiomysql==0.2.0
+pymysql==1.1.2
+
+# Redis
+redis==5.0.1
+
+# Auth & Crypto
+pyjwt==2.9.0
+pycryptodome==3.20.0
+
+# Config
+python-dotenv==1.0.1
+
+# SMS Alert (optional)
+alibabacloud-dysmsapi20170525==3.0.0
+alibabacloud-tea-openapi==0.3.12
+
+# Testing
+pytest>=7.0
+pytest-asyncio>=0.21
